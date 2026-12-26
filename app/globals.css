@@ -1,0 +1,9 @@
+@import "tailwindcss";
+html {
+  background: #1d1c1c;
+  color: #f5f2ea;
+}
+
+.heading {
+  font-family: "Outfit Variable", sans-serif;
+}
