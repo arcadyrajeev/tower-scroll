@@ -43,7 +43,7 @@ const STAGES = [
 const STATS = [
   { at: 0.3, value: 15, suffix: "+", label: "Projects delivered" },
   { at: 0.52, value: 25, suffix: "", label: "Years building" },
-  { at: 0.74, value: 10000, suffix: "L", label: "Sq ft built" },
+  { at: 0.74, value: 10, suffix: "L", label: "Sq ft built" },
 ];
 
 export default function BuildSequence({ frames }: { frames: string[] }) {
